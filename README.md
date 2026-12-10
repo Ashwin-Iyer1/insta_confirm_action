@@ -2,8 +2,6 @@
 
 A browser extension that pauses Instagram web actions for a deliberate **Allow once** or **Cancel action** decision. Includes an offline, interactive test bench built on the same guard used by the extension.
 
-![Offline test bench with actual cancellation and delivery results](docs/test-bench.png)
-
 ## Try it without an account
 
 ```sh
